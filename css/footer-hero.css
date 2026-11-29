@@ -1,0 +1,17 @@
+.footer-hero-img {
+  background-image: url(../img/footer-hero-mobile.jpg);
+}
+
+@media screen and (min-width: 768px) {
+  .footer-hero-img {
+    background-image: url(../img/footer-hero-tablet.jpg);
+    height: 400px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .footer-hero-img {
+    background-image: url(../img/footer-hero-desktop.jpg);
+    height: 600px;
+  }
+}
