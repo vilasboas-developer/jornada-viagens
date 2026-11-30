@@ -37,6 +37,12 @@
   max-width: 312px;
 }
 
+/* PACOTES DE VIAGENS */
+
+.travel-packages.popular-destinations {
+  padding-top: 88px;
+}
+
 @media screen and (min-width: 768px) {
   .destination-items {
     max-width: 648px;
@@ -63,5 +69,11 @@
 
   .item {
     flex: 1;
+  }
+
+  /* PACOTES DE VIAGENS */
+
+  .travel-packages.popular-destinations {
+    padding-top: 104px;
   }
 }

@@ -39,6 +39,30 @@
   grid-column: span 2;
 }
 
+/* PACOTES DE VIAGENS */
+
+.travel-packages .price {
+  font-size: 40px;
+  font-weight: var(--title-weight);
+  margin-top: 32px;
+}
+
+.travel-packages.payments h3 {
+  margin-block: 24px;
+}
+
+.travel-packages .image.first {
+  background-image: url(../img/montagem-japao-um.jpg);
+}
+
+.travel-packages .image.image.second {
+  background-image: url(../img/montagem-japao-dois.jpg);
+}
+
+.travel-packages .image.image.thirty {
+  background-image: url(../img/montagem-japao-tres.jpg);
+}
+
 @media screen and (min-width: 768px) {
   .payments {
     max-width: 648px;
@@ -85,5 +109,17 @@
 
   .image-content {
     width: 790px;
+  }
+
+  /* PACOTES DE VIAGENS */
+
+  .travel-packages .price {
+    margin: 0;
+  }
+
+  .travel-packages .text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 }
