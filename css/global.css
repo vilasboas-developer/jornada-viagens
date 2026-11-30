@@ -16,6 +16,8 @@
   --text-primary-color: #222222;
   --text-secondary-color: #ffffff;
 
+  --input-border-color: #d9d9d9;
+
   --title-weight: 700;
   --menu-text-weight: 500;
   --text-weight: 400;
@@ -41,11 +43,11 @@ article {
 }
 
 * {
+  font-family: "Montserrat", sans-serif;
   box-sizing: border-box;
 }
 
 body {
-  font-family: "Montserrat", sans-serif;
   color: var(--text-primary-color);
 }
 
