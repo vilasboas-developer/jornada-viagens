@@ -80,10 +80,37 @@
           </p>
           <form action="" method="get">
             <div class="form-inputs">
-              <input class="content-text" type="text" placeholder="Seu Nome" />
-              <input class="content-text" type="tel" placeholder="Telefone" />
-              <input class="content-text" type="email" placeholder="Email" />
-              <input class="content-text" type="text" placeholder="Assunto" />
+              <input
+                class="content-text"
+                type="text"
+                name="your-name"
+                id="your-name"
+                placeholder="Seu Nome"
+                autocomplete="name"
+              />
+              <input
+                class="content-text"
+                type="tel"
+                name="telephone"
+                id="telephone"
+                placeholder="Telefone"
+                autocomplete="tel"
+              />
+              <input
+                class="content-text"
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Email"
+                autocomplete="email"
+              />
+              <input
+                class="content-text"
+                type="text"
+                name="subject"
+                id="subject"
+                placeholder="Assunto"
+              />
               <label class="content-text" for="subject-area"
                 >Assunto
                 <textarea id="subject-area"> </textarea>
