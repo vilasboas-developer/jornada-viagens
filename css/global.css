@@ -65,7 +65,7 @@ section.hero {
   text-align: center;
 }
 
-.section-title hr {
+hr {
   width: 180px;
   height: 4px;
   background-color: var(--primary-color);
