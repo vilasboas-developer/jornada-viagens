@@ -2,10 +2,20 @@
   background-image: url(../img/footer-hero-mobile.jpg);
 }
 
+/* PACOTES DE VIAGENS */
+
+.travel-packages .footer-hero-img {
+  background-image: url(../img/japao-destiny-mobile.webp);
+}
+
 @media screen and (min-width: 768px) {
   .footer-hero-img {
     background-image: url(../img/footer-hero-tablet.jpg);
     height: 400px;
+  }
+
+  .travel-packages .footer-hero-img {
+    background-image: url(../img/japao-destiny-tablet.webp);
   }
 }
 
@@ -13,5 +23,9 @@
   .footer-hero-img {
     background-image: url(../img/footer-hero-desktop.jpg);
     height: 600px;
+  }
+
+  .travel-packages .footer-hero-img {
+    background-image: url(../img/footer-hero-destiny.webp);
   }
 }
