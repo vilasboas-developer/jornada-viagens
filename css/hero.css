@@ -41,6 +41,14 @@
   margin-bottom: 32px;
 }
 
+/* CONTATO */
+
+.contact .hero-img {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../img/contato/contato-hero.webp);
+}
+
 @media screen and (min-width: 768px) {
   .hero-img {
     height: 620px;

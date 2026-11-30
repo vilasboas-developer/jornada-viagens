@@ -8,6 +8,12 @@
   background-image: url(../img/japao-destiny-mobile.webp);
 }
 
+/* CONTATO */
+
+.contact .footer-hero-img {
+  background-image: url(../img/contato/contato-footer-hero.jpg);
+}
+
 @media screen and (min-width: 768px) {
   .footer-hero-img {
     background-image: url(../img/footer-hero-tablet.jpg);
